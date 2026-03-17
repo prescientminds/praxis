@@ -1,0 +1,3 @@
+[submodule "la-happy-hours"]
+	path = la-happy-hours
+	url = https://github.com/prescientminds/happy-hunting.git
