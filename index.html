@@ -71,7 +71,7 @@
             border-radius: 12px;
             overflow: hidden;
         }
-        a.project {
+        a.project, div.project {
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -115,6 +115,7 @@
         }
         .tag-live { background: rgba(103,61,230,0.15); color: #8c85ff; }
         .tag-external { background: rgba(140,133,255,0.1); color: #8c85ff; }
+        .tag-private { background: rgba(224,224,224,0.08); color: #b8b4d8; }
         .arrow {
             color: #333;
             font-size: 1.1rem;
@@ -165,16 +166,34 @@
                     <span class="arrow">&rarr;</span>
                 </div>
             </a>
-            <a class="project" href="https://github.com/prescientminds/carbon-tracker" target="_blank" rel="noopener">
+            <a class="project" href="https://prescientminds.github.io/barclay-pt/" target="_blank" rel="noopener">
                 <div class="project-info">
-                    <span class="project-name">Carbon Tracker</span>
-                    <span class="project-desc">Article 6 implementation — bilateral agreements, ITMOs, country readiness</span>
+                    <span class="project-name">Barclay Physical Therapy</span>
+                    <span class="project-desc">Scroll-drawn 3D site for a cycling physical therapist</span>
                 </div>
                 <div class="project-right">
                     <span class="project-tag tag-external">GitHub</span>
                     <span class="arrow">&rarr;</span>
                 </div>
             </a>
+            <div class="project">
+                <div class="project-info">
+                    <span class="project-name">Voice Booth</span>
+                    <span class="project-desc">Local voice studio — record a script, convert it to another voice, typed speech with stress and accents</span>
+                </div>
+                <div class="project-right">
+                    <span class="project-tag tag-private">Local app</span>
+                </div>
+            </div>
+            <div class="project">
+                <div class="project-info">
+                    <span class="project-name">Carbon Tracker</span>
+                    <span class="project-desc">Article 6 implementation — bilateral agreements, ITMOs, country readiness</span>
+                </div>
+                <div class="project-right">
+                    <span class="project-tag tag-private">Private</span>
+                </div>
+            </div>
         </div>
     </div>
 </body>
