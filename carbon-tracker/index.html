@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon Tracker — praxis.</title>
+    <meta name="description" content="Article 6 Tracker: bilateral carbon agreements, ITMO transfers and country readiness under Article 6 of the Paris Agreement.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #1F1346;
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 64px 24px 96px;
+            line-height: 1.65;
+        }
+        .container { max-width: 880px; margin: 0 auto; }
+        .back {
+            display: inline-block;
+            font-size: 0.85rem;
+            color: #8c85ff;
+            text-decoration: none;
+            margin-bottom: 40px;
+        }
+        .back:hover { color: #fff; }
+        .back .dot { color: #673de6; }
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: -0.04em;
+            color: #fff;
+            line-height: 1.15;
+        }
+        .lede {
+            font-size: 1.05rem;
+            color: #b8b4d8;
+            max-width: 640px;
+            margin: 16px 0 24px;
+        }
+        .visit {
+            display: inline-block;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #fff;
+            background: #673de6;
+            padding: 10px 20px;
+            border-radius: 24px;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .visit:hover { background: #8c85ff; }
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #fff;
+            margin: 64px 0 12px;
+        }
+        p { max-width: 680px; margin-bottom: 16px; color: #d4d1ea; }
+        strong { color: #fff; font-weight: 600; }
+        figure { margin: 28px 0 8px; }
+        figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid #2f1c6a;
+        }
+        figure.narrow img { max-width: 360px; margin: 0 auto; }
+        figure.mid img { max-width: 620px; margin: 0 auto; }
+        figcaption { font-size: 0.8rem; color: #8a84b8; margin-top: 10px; text-align: center; }
+        ul { list-style: none; max-width: 680px; }
+        li {
+            padding: 14px 0;
+            border-top: 1px solid #2f1c6a;
+            color: #d4d1ea;
+        }
+        li:last-child { border-bottom: 1px solid #2f1c6a; }
+        a.inline { color: #8c85ff; }
+        a.inline:hover { color: #fff; }
+        .hero { margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a class="back" href="../">&larr; praxis<span class="dot">.</span></a>
+
+        <h1>Carbon Tracker</h1>
+        <p class="lede">Article 6 of the Paris Agreement lets one country pay for emission cuts in another and count them toward its own target. The Article 6 Tracker follows how far each country has actually gone: from a signed bilateral agreement, to a formal authorization, to credits transferred across a border.</p>
+        <p style="color:#8a84b8;font-size:0.9rem">Private research tool · no public link</p>
+
+        <figure class="hero">
+            <img src="images/carbon-tracker-overview.jpg" alt="Article 6 Tracker overview: headline counts, readiness tiers and carbon price comparison" width="1600" height="1000">
+        </figure>
+
+        <h2>Readiness that's computed from the records</h2>
+        <p>Each country sits in one of four tiers (Early, Arranged, Authorized, Transferred), and the tier is calculated from the agreements, letters of authorization and transfers on file. Nobody assigns it by hand. The overview sets those tiers beside a comparison of compliance carbon prices and the voluntary-market median, and lists every international transfer completed so far.</p>
+
+        <h2>Every country in one table</h2>
+        <p>Filter by tier, by buyer or host, or by countries with voluntary-market projects. Each row shows deals signed, whether the initial report and letters of authorization exist, transfers, project counts, voluntary prices and the year of the country's climate target.</p>
+        <figure>
+            <img src="images/carbon-tracker-countries.jpg" alt="Countries table filtered by tier, with deals, reports, transfers, projects, prices and targets" width="1600" height="1000" loading="lazy">
+        </figure>
+
+        <h2>A page per country</h2>
+        <p>Each country page brings together its designated authority, framework and reporting status, bilateral agreements by partner and date, transfers with volumes and recipients, its national climate target and its voluntary-market record.</p>
+        <figure>
+            <img src="images/carbon-tracker-ghana.jpg" alt="Ghana country page: Article 6 status, four bilateral agreements and one transfer" width="1600" height="667" loading="lazy">
+        </figure>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><strong>Five data feeds</strong> (Carbonmark, CarbonPlan, Climate TRACE, Climate Watch, ICAP) joined to a hand-compiled Article 6 dataset.</li>
+            <li><strong>A validator</strong> recomputes every tier and checks each transfer's source on every run.</li>
+        </ul>
+    </div>
+</body>
+</html>

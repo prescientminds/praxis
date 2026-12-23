@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Booth — praxis.</title>
+    <meta name="description" content="Voice Booth: a local voice studio. Record, type or upload, convert to a synthetic voice, shape it and export a WAV.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #1F1346;
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 64px 24px 96px;
+            line-height: 1.65;
+        }
+        .container { max-width: 880px; margin: 0 auto; }
+        .back {
+            display: inline-block;
+            font-size: 0.85rem;
+            color: #8c85ff;
+            text-decoration: none;
+            margin-bottom: 40px;
+        }
+        .back:hover { color: #fff; }
+        .back .dot { color: #673de6; }
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: -0.04em;
+            color: #fff;
+            line-height: 1.15;
+        }
+        .lede {
+            font-size: 1.05rem;
+            color: #b8b4d8;
+            max-width: 640px;
+            margin: 16px 0 24px;
+        }
+        .visit {
+            display: inline-block;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #fff;
+            background: #673de6;
+            padding: 10px 20px;
+            border-radius: 24px;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .visit:hover { background: #8c85ff; }
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #fff;
+            margin: 64px 0 12px;
+        }
+        p { max-width: 680px; margin-bottom: 16px; color: #d4d1ea; }
+        strong { color: #fff; font-weight: 600; }
+        figure { margin: 28px 0 8px; }
+        figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid #2f1c6a;
+        }
+        figure.narrow img { max-width: 360px; margin: 0 auto; }
+        figure.mid img { max-width: 620px; margin: 0 auto; }
+        figcaption { font-size: 0.8rem; color: #8a84b8; margin-top: 10px; text-align: center; }
+        ul { list-style: none; max-width: 680px; }
+        li {
+            padding: 14px 0;
+            border-top: 1px solid #2f1c6a;
+            color: #d4d1ea;
+        }
+        li:last-child { border-bottom: 1px solid #2f1c6a; }
+        a.inline { color: #8c85ff; }
+        a.inline:hover { color: #fff; }
+        .hero { margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a class="back" href="../">&larr; praxis<span class="dot">.</span></a>
+
+        <h1>Voice Booth</h1>
+        <p class="lede">A voice studio that runs on one Mac. Record a line, upload one, or type it and have it spoken; clean it, re-speak it in a different synthetic voice, shape the result with six sliders, and export a WAV ready for video. Nothing leaves the machine.</p>
+        <p style="color:#8a84b8;font-size:0.9rem">Local app · no public link</p>
+
+        <figure class="hero">
+            <img src="images/voice-booth-source.jpg" alt="Voice Booth source step with a typed line spoken and its waveform in the player" width="1600" height="1000">
+        </figure>
+
+        <h2>Type it and have it spoken</h2>
+        <p>Typed text is read aloud by a local text-to-speech model. The writing controls the delivery: commas, dashes and periods add pauses of set lengths, a question mark lifts the end of a sentence, and a word in CAPS gets the stress. An accent menu covers American, British, Scottish, Caribbean, New York and accented English in several other languages. A known list of NBA names keeps the pronunciations right.</p>
+
+        <h2>Re-speak it in another voice</h2>
+        <p>The Transform step uses neural voice conversion: it keeps your words, timing and intonation and swaps the voice. The built-in target voices are synthetic, made from text-to-speech voices, so no real person's voice is copied. A Design panel mixes two or three voices into a new one.</p>
+        <figure class="mid">
+            <img src="images/voice-booth-transform.jpg" alt="Transform step: target voice, quality and pitch shift" width="1200" height="632" loading="lazy">
+        </figure>
+
+        <h2>Shape the result</h2>
+        <p>Six sliders (pitch, body, expressiveness, speed, warmth, breath) adjust the final voice, with presets like Gravel &amp; slow, Announcer and Feminine as starting points. Export trims dead air at both ends and normalizes loudness for Instagram.</p>
+        <figure class="mid">
+            <img src="images/voice-booth-adjust.jpg" alt="Adjust step with slider presets and six sliders" width="1200" height="1112" loading="lazy">
+        </figure>
+
+        <h2>Record a whole script</h2>
+        <p>Script mode splits a script into one row per line. Record each line as many times as you like, star the keeper, then stitch the starred takes into one file with set pauses between them. Space starts and stops a take, and the arrow keys move between lines.</p>
+        <figure class="mid">
+            <img src="images/voice-booth-script.jpg" alt="Script mode with a script split into three lines, each with its own record button" width="1200" height="1476" loading="lazy">
+        </figure>
+
+        <h2>Also</h2>
+        <ul>
+            <li><strong>Help on every control:</strong> a small ? beside each one explains it in a line or two.</li>
+            <li><strong>Noise cleanup</strong> before conversion, with Raw, Cleaned, Transformed and Final versions one click apart in the player.</li>
+            <li><strong>Built from open-source models</strong> (Kokoro, Seed-VC, DeepFilterNet), installed from their official repositories.</li>
+        </ul>
+    </div>
+</body>
+</html>
